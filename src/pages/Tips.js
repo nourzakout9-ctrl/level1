@@ -1,12 +1,11 @@
 import Footer from '../components/Footer';
 import Header from "../components/Header";
+import Content from '../components/Content';
 export default function Tips() {
   return (
     <>
   <Header/>
-  <main className='page-content'>
-Tips pages
-  </main>
+  <Content data="Tips" developer="nour"/>
 <Footer/>
 </>
   )
