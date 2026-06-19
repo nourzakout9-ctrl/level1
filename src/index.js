@@ -7,6 +7,7 @@ import Basic from './pages/Basic';
 import Framework from "./pages/Framework";
 import Tips from "./pages/Tips";
 import { HelmetProvider } from 'react-helmet-async';
+import * as serviceWorkerRegistration from './serviceWorkerRegistration';
 
 const router = createBrowserRouter([
   {
@@ -36,5 +37,5 @@ root.render(
     </HelmetProvider>
   </React.StrictMode>
 );
-
+serviceWorkerRegistration.register();
 
