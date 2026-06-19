@@ -23,39 +23,7 @@ body {
 }
 
 /* ================= HEADER ================= */
-header {
-  background-color: #19a8e3;
-}
 
-h1 {
-  padding: 20px;
-  font-size: 25px;
-}
-
-.header {
-  display: flex;
-  justify-content: space-around;
-}
-
-.flex {
-  display: flex;
-}
-
-.main-list {
-  padding: 20px;
-  font-size: 19px;
-}
-
-.main-link:hover {
-  background-color: rgb(21, 2, 79);
-  box-shadow: 0 0 5px rgb(21, 2, 79);
-  border-radius: 5px;
-}
- .main-link.active{
-    background-color: rgb(21, 2, 79);
-  box-shadow: 0 0 5px rgb(21, 2, 79);
-  border-radius: 5px;
- }
 /* ================= HERO SECTION ================= */
 .hero-section {
   min-height: calc(100vh - 160px);
@@ -115,14 +83,3 @@ h1 {
 }
 
 /* ================= FOOTER ================= */
-footer {
-  background-color: #19a8e3;
-  padding: 20px 0;
-  text-align: center;
-  font-size: 18px;
-  color: white;
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-}
