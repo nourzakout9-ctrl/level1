@@ -1,8 +1,12 @@
 import Footer from '../components/Footer';
 import Header from "../components/Header";
+import { Helmet} from 'react-helmet-async';
 export default function Home() {
   return (
       <>
+          <Helmet>
+        <title>Home Page</title>
+      </Helmet>
   <Header/>
   <main className="hero-section">
     <div className="hero-text">
